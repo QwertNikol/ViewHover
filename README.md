@@ -4,7 +4,7 @@ English · [Русский](README-RU.md)
 
 A lightweight, hover-based file preview utility for Windows. Designed for artists and developers who browse large collections of media and 3D assets.
 
-## [Download the latest release](https://github.com/QwertNikol/ViewHover/releases/latest)
+## [⬇ Download ViewHover 7.0.8](https://github.com/QwertNikol/ViewHover/releases/download/v7.0.8/ViewHover-7.0.8-Portable.zip)
 
 ### Features
 
