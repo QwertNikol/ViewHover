@@ -4,7 +4,7 @@
 
 Лёгкая утилита мгновенного предпросмотра файлов в Windows. Особенно удобна при работе с большими коллекциями медиафайлов, 3D-моделей и анимаций.
 
-## [Скачать последнюю версию](https://github.com/QwertNikol/ViewHover/releases/latest)
+## [⬇ Download ViewHover 7.0.8](https://github.com/QwertNikol/ViewHover/releases/download/v7.0.8/ViewHover-7.0.8-Portable.zip)
 
 ### Возможности
 
